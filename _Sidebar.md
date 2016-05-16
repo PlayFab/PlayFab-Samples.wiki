@@ -4,10 +4,14 @@
 <ul>
 <li> <strong>Basic PlayFab Usage</strong>
 <ul>
-<li> <a href="">Beginner's Guide</a> </li>
-<li> <a href="">Using Game Manager</a> </li>
-<li> <a href="">Testing the PlayFab API with Postman</a> </li>
-
+<li><a href="">Beginner's Guide</a></li>
+<li><a href="">Game Manager Tour</a></li>
+<li><a href="">Using Cloud Script</a></li>
+<li><a href="">The Power of PlayStream</a></li>
+<li><a href=""> Game Economy Management </a></li>
+<li><a href="">Tracking and Managing your Players</a></li>
+<li><a href="">Saving & Retrieving Data</a></li>
+<li><a href="">Basic Push Notifications</a></li>
 <ul>
 </li>
 
@@ -37,6 +41,7 @@
 </li>
 <li> <strong>Misc Guides</strong>
 <ul>
+<li> <a href="">Testing the PlayFab API with Postman</a> </li>
 <li> <a href="">Parse Migration Guide</a> </li>
 <ul>
 </li>
