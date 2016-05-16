@@ -2,14 +2,7 @@
 
 ### Guides
 <ul>
-<li> <strong>Quick Start SDK Guides</strong> 
-<ul>
-<li> <a href="">Unity 3D </a> </li>
-<li> <a href=""> JavaScript </a> </li>
-<ul>
-</li>
-
-<li> <strong>PlayFab Feature Guides</strong>
+<li> <strong>Basic PlayFab Usage</strong>
 <ul>
 <li> <a href="">Beginner's Guide</a> </li>
 <li> <a href="">Using Game Manager</a> </li>
@@ -17,6 +10,20 @@
 <ul>
 </li>
 
+<li> <strong>SDK Quick Start Guides</strong> 
+<ul>
+<li> <a href="">Unity 3D </a> </li>
+<li> <a href=""> JavaScript </a> </li>
+<ul>
+</li>
+
+<li> <strong>Advanced PlayFab Usage</strong>
+<ul>
+<li> <a href="">Beginner's Guide</a> </li>
+<li> <a href="">Using Game Manager</a> </li>
+<li> <a href="">Basic Push Notifications</a> </li>
+<ul>
+</li>
 <li> <strong>Misc Guides</strong>
 <ul>
 <li> <a href="">Parse Migration Guide</a> </li>
@@ -31,6 +38,8 @@
 <li> <a href=""> Dedicated Servers </a> </li>
 </ul>
 
+### <a href=""> Recipes </a> 
+This subdirectory contains quick examples that show off how to implement common patterns and mechanics on the PlayFab platform.
 
 ### Reference
 <ul>
