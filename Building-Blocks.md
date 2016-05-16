@@ -1,5 +1,5 @@
 Below is a list of fundamental concepts on which PlayFab is based. We have termed these _"Building Blocks"_ because all PlayFab-based solutions will be built around these foundational concepts.
-````
+
 ----
 **Accounts** -- The PlayFab account system is responsible for verifying client details and issuing authorization tickets. We support most common 3rd party providers (including, but not limited to: Facebook, Steam, iOS devices, Android devices, Xbox, and PSN). PlayFab clients must authenticate before accessing our APIs. Additionally our data models revolve around the Player Account, making it easy to save and retrieve data specific to the current player.
 
