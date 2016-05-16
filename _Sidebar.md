@@ -33,14 +33,17 @@
 </li>
 </ul>
 
+-----
 ### Tutorials
 <ul>
 <li> <a href=""> Dedicated Servers </a> </li>
 </ul>
 
+-----
 ### <a href=""> Recipes </a> 
 This subdirectory contains quick examples that show off how to implement common patterns and mechanics on the PlayFab platform.
 
+-----
 ### Reference
 <ul>
 <li> <a href="https://api.playfab.com/"> Documentation Home </a> </li>
