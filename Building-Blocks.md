@@ -4,7 +4,7 @@ Below is a list of fundamental concepts on which PlayFab is based. We have terme
 <a name ="Accounts"> **Accounts** </a> -- The PlayFab account system is responsible for verifying client details and issuing authorization tickets. We support most common 3rd party providers (including, but not limited to: Facebook, Steam, iOS devices, Android devices, Xbox, and PSN). PlayFab clients must authenticate before accessing our APIs. Additionally our data models revolve around the Player Account, making it easy to save and retrieve data specific to the current player.
 
 ----
-**Actions** (PlayStream) -- The activities triggered when an event or player data passes a corresponding rule set. Separate actions can be taken when entering or exiting a segment.
+<a name ="Actions"> **Actions** </a> (PlayStream) -- The activities triggered when an event or player data passes a corresponding rule set. Separate actions can be taken when entering or exiting a segment.
 
 ----
 **Catalog / Virtual Goods** -- Catalogs contain CatalogItems. CatalogItems offer an easy way to manage your game's items. CatalogItems can be configured in multiple ways, offering a corollary to just about every type of virtual good that your game might use. Examples of the five most common uses for CatalogItems include:
