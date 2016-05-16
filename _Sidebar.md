@@ -2,17 +2,6 @@
 
 ### Guides
 <ul>
-<li> <strong>Basic PlayFab Usage</strong>
-<ul>
-<li><a href="">Beginner's Guide</a></li>
-<li><a href="">Game Manager Tour</a></li>
-<li><a href="">Player Authentication</a></li>
-<li><a href="">Title-wide Data Saving & Retrieving</a></li>
-<li><a href="">Item and Economy Management</a></li>
-<li> <a href="">Using the Add-on Marketplace</a> </li>
-</ul>
-</li>
-
 <li> <strong>SDK Quick Start Guides</strong> 
 <ul>
 <li> <a href="">Unity 3D</a> </li>
@@ -28,6 +17,17 @@
 <li> <a href="">Android</a></li>
 <li> <a href="">Objective C</a></li>
 <li> <a href="">Xamarin</a> </li>
+</ul>
+</li>
+
+<li> <strong>Basic PlayFab Usage</strong>
+<ul>
+<li><a href="">Beginner's Guide</a></li>
+<li><a href="">Game Manager Tour</a></li>
+<li><a href="">Player Authentication</a></li>
+<li><a href="">Title-wide Data Saving & Retrieving</a></li>
+<li><a href="">Item and Economy Management</a></li>
+<li> <a href="">Using the Add-on Marketplace</a> </li>
 </ul>
 </li>
 
