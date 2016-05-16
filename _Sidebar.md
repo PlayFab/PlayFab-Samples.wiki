@@ -35,10 +35,12 @@
 
 <li> <strong>Advanced PlayFab Usage</strong>
 <ul>
-<li> <a href="">Basic Push Notifications</a> </li>
-
-<ul>
+<li> <a href="">Calling Webhooks from Cloud Script</a> </li>
+<li> <a href="">Custom Game Servers</a> </li>
+<li> <a href="">Using Resettable Statistics and Leaderboards</a> </li>
+</ul>
 </li>
+
 <li> <strong>Misc Guides</strong>
 <ul>
 <li> <a href="">Testing the PlayFab API with Postman</a> </li>
