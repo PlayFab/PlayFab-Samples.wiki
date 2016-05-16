@@ -6,29 +6,38 @@
 <ul>
 <li> <a href="">Beginner's Guide</a> </li>
 <li> <a href="">Using Game Manager</a> </li>
-<li> <a href="">Basic Push Notifications</a> </li>
+<li> <a href="">Testing the PlayFab API with Postman</a> </li>
+
 <ul>
 </li>
 
 <li> <strong>SDK Quick Start Guides</strong> 
 <ul>
-<li> <a href="">Unity 3D </a> </li>
-<li> <a href=""> JavaScript </a> </li>
+<li> <a href="">Unity 3D</a> </li>
+<li> <a href="">Unreal</a> </li>
+<li> <a href="">C#</a> </li>
+<li> <a href="">C++</a> </li>
+<li> <a href="">JavaScript</a></li>
+<li> <a href="">ActionScript</a></li>
+<li> <a href="">Node.js</a></li>
+<li> <a href="">Lumberyard</a></li>
+<li> <a href="">Cocos2d-x</a></li>
+<li> <a href="">Java</a></li>
+<li> <a href="">Android</a></li>
+<li> <a href="">Objective C</a></li>
+<li> <a href="">Xamarin</a> </li>
 <ul>
 </li>
 
 <li> <strong>Advanced PlayFab Usage</strong>
 <ul>
-<li> <a href="">Beginner's Guide</a> </li>
-<li> <a href="">Using Game Manager</a> </li>
 <li> <a href="">Basic Push Notifications</a> </li>
+
 <ul>
 </li>
 <li> <strong>Misc Guides</strong>
 <ul>
 <li> <a href="">Parse Migration Guide</a> </li>
-<li> <a href="">Testing the PlayFab API with Postman</a> </li>
-<li> <a href="">Game Manager Guide</a> </li>
 <ul>
 </li>
 </ul>
