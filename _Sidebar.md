@@ -8,7 +8,7 @@
 <li><a href="">Game Manager Tour</a></li>
 <li><a href="">Using Cloud Script</a></li>
 <li><a href="">The Power of PlayStream</a></li>
-<li><a href="">Game Economy Management </a></li>
+<li><a href="">Item and Economy Management</a></li>
 <li><a href="">Player Management </a></li>
 <li><a href="">Saving & Retrieving Data</a></li>
 <li><a href="">Basic Push Notifications</a></li>
