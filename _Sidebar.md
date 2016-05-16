@@ -14,7 +14,7 @@
 <li><a href="">Basic Push Notifications</a></li>
 <li> <a href="">Using the Add-on Marketplace</a> </li>
 <li> <a href="">Statistics and Leaderboards</a> </li>
-<li> <a href="">Statistics and Leaderboards</a> </li>
+<li> <a href="">JSON, PlayFab and You</a> </li>
 <ul>
 </li>
 
