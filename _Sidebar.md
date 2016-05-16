@@ -34,15 +34,16 @@
 </ul>
 
 -----
-### Tutorials
-Tutorials are complete examples accompanied by guides 
-
------
 ### <a href=""> Recipes </a> 
 Recipes are quick examples that show off how to implement common patterns and mechanics on the PlayFab platform.
 
 -----
+### <a href="">Tutorials</a>
+Tutorials are thorough examples detailing complex integrations with example code and complete documentation.
+
+-----
 ### Reference
+
 <ul>
 <li> <a href="https://api.playfab.com/"> Documentation Home </a> </li>
 <li> <a href=""> Building Blocks </a> </li>
