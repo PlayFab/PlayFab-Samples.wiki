@@ -35,13 +35,11 @@
 
 -----
 ### Tutorials
-<ul>
-<li> <a href=""> Dedicated Servers </a> </li>
-</ul>
+Tutorials are complete examples accompanied by guides 
 
 -----
 ### <a href=""> Recipes </a> 
-This subdirectory contains quick examples that show off how to implement common patterns and mechanics on the PlayFab platform.
+Recipes are quick examples that show off how to implement common patterns and mechanics on the PlayFab platform.
 
 -----
 ### Reference
@@ -51,4 +49,6 @@ This subdirectory contains quick examples that show off how to implement common 
 <li> <a href=""> Client API </a> </li>
 <li> <a href=""> Server API </a> </li>
 <li> <a href=""> Admin API </a> </li>
+<li> <a href=""> PlayFab Blog </a> </li>
+<li> <a href=""> Developer Community</a> </li>
 </ul>
