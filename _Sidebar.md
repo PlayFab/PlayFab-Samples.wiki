@@ -2,7 +2,7 @@
 <ul>
 <li> <a href=""> Beginner's Guide </a> </li>
 
-<li> **Getting Started Guides**
+<li> <strong>Getting Started Guides</strong>
 <ul>
 <li> <a href="">Unity 3D </a> </li>
 <li> <a href=""> JavaScript </a> </li>
