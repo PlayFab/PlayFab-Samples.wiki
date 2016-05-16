@@ -39,6 +39,7 @@
 <li> <a href="">JSON, PlayFab and You</a> </li>
 <li><a href="">Using Cloud Script</a></li>
 <li><a href="">The Power of PlayStream</a></li>
+<li><a href="">Accepting 3rd Party Payments</a></li>
 <ul>
 </li>
 <li> <strong>Advanced PlayFab Usage</strong>
