@@ -12,6 +12,7 @@
 <li><a href="">Player Management </a></li>
 <li><a href="">Saving & Retrieving Data</a></li>
 <li><a href="">Basic Push Notifications</a></li>
+<li> <a href="">Using the Add-on Marketplace</a> </li>
 <ul>
 </li>
 
@@ -35,6 +36,8 @@
 
 <li> <strong>Advanced PlayFab Usage</strong>
 <ul>
+<li> <a href="">Managing Friends</a> </li>
+<li> <a href="">Reporting and Analytics</a> </li>
 <li> <a href="">Calling Webhooks from Cloud Script</a> </li>
 <li> <a href="">Custom Game Servers</a> </li>
 <li> <a href="">Using Resettable Statistics and Leaderboards</a> </li>
