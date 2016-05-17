@@ -18,10 +18,7 @@ Below is a list of fundamental concepts on which PlayFab is based. We have terme
 ----
 **Bundles** -- A collection of virtual currencies and virtual items that when obtained are automatically unpacked into the player's inventory
 
-----
-**Bundles** -- A collection of virtual currencies and virtual items that when obtained are automatically unpacked into the player's inventory
-
-----
+=====
 **Locked & Unlocked Containers** -- A collection of virtual currencies and virtual items that must me manually 
 unpacked by the User. Containers can be unlocked or locked with a key (another item that the player must also have before unpacking)
 
