@@ -1,6 +1,7 @@
 ## Documentation Index
 
 ### Guides
+Guides offer a how-to style series of steps accompanied by photos and/or code.
 <ul>
 <li> <a href="#">SDK Quick Start Guides</a> </li>
 <li> <a href="#">Basic PlayFab Usage</a></li>
