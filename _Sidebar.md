@@ -71,7 +71,11 @@ Recipes are quick examples that show off how to implement common patterns and me
 -----
 ### <a href="">Tutorials</a>
 Tutorials are thorough examples detailing complex integrations with example code and complete documentation.
-
+<ul>
+<li> <a href="">Setting up a dedicated server</a> </li>
+<li> <a href="">Integrating 3rd Party Payments</a> </li>
+<li> <a href="">Photon Integration Example</a> </li>
+<ul>
 -----
 ### Reference
 
