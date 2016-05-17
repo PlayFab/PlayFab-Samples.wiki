@@ -75,7 +75,7 @@ Tutorials are thorough examples detailing complex integrations with example code
 <li> <a href="">Setting up a dedicated server</a> </li>
 <li> <a href="">Integrating 3rd Party Payments</a> </li>
 <li> <a href="">Photon Integration Example</a> </li>
-<ul>
+</ul>
 -----
 ### Reference
 
