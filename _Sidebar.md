@@ -28,9 +28,7 @@ Tutorials are thorough examples detailing complex integrations with example code
 <ul>
 <li> <a href="https://api.playfab.com/"> Documentation Home </a> </li>
 <li> <a href=""> Building Blocks </a> </li>
-<li> <a href=""> Client API </a> </li>
-<li> <a href=""> Server API </a> </li>
-<li> <a href=""> Admin API </a> </li>
+<li> <a href=""> API Sets</a> </li>
 <li> <a href=""> PlayFab Blog </a> </li>
 <li> <a href=""> Developer Community</a> </li>
 </ul>
