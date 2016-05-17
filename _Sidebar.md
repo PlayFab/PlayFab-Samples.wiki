@@ -2,14 +2,11 @@
 
 ### Guides
 <ul>
-<li> <strong>SDK Quick Start Guides</strong> </li>
-
-<li> <strong>Basic PlayFab Usage</strong></li>
-
-<li> <strong>Intermediate PlayFab Usage</strong></li>
-<li> <strong>Advanced PlayFab Usage</strong></li>
-
-<li> <strong>Misc Guides</strong></li>
+<li> <a href="#">SDK Quick Start Guides</a> </li>
+<li> <a href="#">Basic PlayFab Usage</a></li>
+<li> <a href="#">Intermediate PlayFab Usage</a></li>
+<li> <a href="#">Advanced PlayFab Usage</a></li>
+<li> <a href="#">Misc Guides</a></li>
 </ul>
 
 -----
