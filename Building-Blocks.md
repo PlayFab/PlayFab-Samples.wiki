@@ -104,8 +104,7 @@ Similar to CharacterStatistics, except stored at a per-character level.
 **Stores / Store Items** -- Stores serve a subset of CatalogItems; these items can be offered at alternative prices when compared to those set on the corresponding CatalogItem
 
 ----
-Title Data
-TitleData represents any data stored at the title level. This is the broadest data set, all clients and servers may view TitleData. Often times, general game configuration settings are stored in TitleData and are typically one of the first APIs called when clients connect.
+**Title Data** -- Represents any data stored at the title level. This is the broadest data set, all clients and servers may view TitleData. Often times, general game configuration settings are stored in TitleData and are typically one of the first APIs called when clients connect.
 
 ----
 **Title Id** -- Your title's unique identifier. This id can be obtained from the Game Manager under Settings > Credentials. This value must be manually set in the SDK before calling into the service.
